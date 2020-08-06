@@ -3,7 +3,7 @@ HERON (Holistic Energy Resource Optimization Network) is a software framework to
 workflows solving complex resource allocation problems to meet target economic
 goals.
 
-It leverages probabilistic analysis tool [raven](https://github.com/idaholab/raven)
+It leverages probabilistic analysis tool [RAVEN](https://github.com/idaholab/raven)
 to run constructed workflows. HERON is a plugin for RAVEN.
 
 # Installation
@@ -30,5 +30,5 @@ To subscribe, you can:
 
 # Examples
 
-Examples of integration tests for HERON can be found at HERON/tests/integration_tests.
+Examples of integration tests for HERON can be found at [HERON/tests/integration_tests](tests/integration_tests).
 
