@@ -1,3 +1,4 @@
+![HERON Logo](https://github.com/idaholab/HERON/blob/devel/logos/HERON_logo_full.png)
 # HERON
 HERON (Holistic Energy Resource Optimization Network) is a software framework to construct
 workflows solving complex resource allocation problems to meet target economic
