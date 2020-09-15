@@ -7,7 +7,7 @@ This is a work in progress, please request additional entries if you see somethi
 You can set up debugging RUN configurations for HERON. An example is included here for user `talbpw`. Note that you'll have to change paths for the specific files you want to run in the `args` section of each configuration.
 
 To get to the configurations, in VSCode, go under "Run" then "Open Configurations."
-
+```
 {{
 	"launch": {
 		"version": "0.2.0",
@@ -59,3 +59,4 @@ To get to the configurations, in VSCode, go under "Run" then "Open Configuration
 		]
 	}
 }
+```
