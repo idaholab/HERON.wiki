@@ -34,6 +34,7 @@ installing RAVEN plugins (including HERON) can be found [on RAVEN's website](htt
 The HERON documentation can be compiled from TeX by navigating to HERON/doc and:
 - Windows: using `git bash`, run `make_docs.bat`
 - OSX/Unix: running `make`.
+
 The resulting documentation will be in the `pdfs` folder under `HERON/doc`.
 
 # User Group
