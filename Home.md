@@ -52,5 +52,5 @@ To subscribe, you can:
 
 # Examples
 
-Examples of integration tests for HERON can be found at [HERON/tests/integration_tests](tests/integration_tests).
+Examples of integration tests for HERON can be found at [HERON/tests/integration_tests](https://github.com/idaholab/HERON/tree/devel/tests/integration_tests).
 
