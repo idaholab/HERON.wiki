@@ -26,8 +26,9 @@ The following are a selection of technical reports, conference proceedings, and 
 
 # Installation
 
-Instructions for
-installing RAVEN plugins (including HERON) can be found [on RAVEN's website](https://github.com/idaholab/raven/wiki/Plugins).
+HERON is a RAVEN plugin, and so requires [installing RAVEN](https://github.com/idaholab/raven/wiki/installationMain).
+
+Instructions for installing RAVEN plugins (including HERON) after RAVEN is installed can be found [on RAVEN's Plugins page](https://github.com/idaholab/raven/wiki/Plugins).
 
 # Documentation
 
