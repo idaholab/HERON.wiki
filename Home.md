@@ -30,6 +30,8 @@ HERON is a RAVEN plugin, and so requires [installing RAVEN](https://github.com/i
 
 Instructions for installing RAVEN plugins (including HERON) after RAVEN is installed can be found [on RAVEN's Plugins page](https://github.com/idaholab/raven/wiki/Plugins).
 
+HERON also requires the RAVEN plugin [TEAL](https://github.com/idaholab/TEAL), which can be installed using the RAVEN plugin installation instructions above.
+
 # Documentation
 
 The HERON documentation can be compiled from TeX by navigating to HERON/doc and:
