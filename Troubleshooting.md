@@ -43,14 +43,14 @@ There have been some issues with installing the IPOPT solver on Windows, particu
 
           (a) Open Windows Settings
 
-            <img src="https://github.com/idaholab/HERON/assets/109242402/b2e9ca01-87ba-4a10-b4ba-efbbe694dc68" width="60%" height="60%">
+            <img src="https://github.com/idaholab/HERON/assets/109242402/b2e9ca01-87ba-4a10-b4ba-efbbe694dc68" width="75%" height="75%">
 
           (b) Select "edit environment variables for your account" (NOT the system variables)
 
-            <img src="https://github.com/idaholab/HERON/assets/109242402/df3763a9-df0f-475b-a723-5daef46cf109" width="60%" height="60%">
+            <img src="https://github.com/idaholab/HERON/assets/109242402/df3763a9-df0f-475b-a723-5daef46cf109" width="75%" height="75%">
 
           (c) Add the path location of IPOPT executable to your path:
 
-            <img src="https://github.com/idaholab/HERON/assets/109242402/2936400f-d1c6-4146-854d-199c87529386" width="60%" height="60%">
+            <img src="https://github.com/idaholab/HERON/assets/109242402/2936400f-d1c6-4146-854d-199c87529386" width="75%" height="75%">
 
 If (1) and (2) generate a executable but when running HERON/RAVEN it errors saying the IPOPT executable can't be found, be sure to follow steps 3(a) - 3(c). 
