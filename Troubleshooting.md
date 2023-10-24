@@ -34,7 +34,7 @@ There have been some issues with installing the IPOPT solver on Windows, particu
    ```
    You will know IPOPT is successfully installed if you can find `ipopt.exe` (try searching through File Explorer, sometimes its in a subdirectory `Ipopt/bin/ipopt.exe`). 
 
-3) If all else fails, manually install from [https://www.coin-or.org/download/binary/Ipopt/](https://www.coin-or.org/download/binary/Ipopt/)
+3) If all else fails, manually install from [https://github.com/coin-or/Ipopt/releases](https://github.com/coin-or/Ipopt/releases)
    - Download the binary file for a `win64` installation
    - Extract to desired directory (suggest somewhere in Documents or a general location)
    - Find the executable under `bin/ipopt`
