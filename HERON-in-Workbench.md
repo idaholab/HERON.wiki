@@ -14,3 +14,8 @@ Click
 `File -> Configurations -> Add -> Heron`
 and in the `Executable` Value column specify the path to HERON.
 
+## Converting XML files to .heron files
+
+There is a command line workbench tool to convert XML HERON input files into .heron files used by Workbench.
+
+`WB/rte/entry.sh WB/rte/util/xml2eddi.py path/to/heron_input.xml > path/to/heron_input.heron `
