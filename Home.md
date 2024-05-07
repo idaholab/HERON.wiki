@@ -40,20 +40,18 @@ The HERON documentation can be compiled from TeX by navigating to HERON/doc and:
 
 The resulting user manual will be in the `pdfs` folder under `HERON/doc`. The resulting SQA documentation will be in the `sqa_built_documents` folder under `HERON/doc/sqa`.
 
-# User Group
+# Stay Up to Date
 
-HERON has a user group email list. This email list can be used for:
-- Developers announcing releases or notifications
-- Users asking questions about installation or usage
-- etc
+HERON uses the Discussions tab on the HERON github repository to post news and other messages. 
 
-The email address is inl-heron-users@googlegroups.com. 
+We previously had an emailing list that has since been discontinued.
 
-To subscribe, you can:
-- Email inl-heron-users-subscribe@googlegroups.com, or
-- Navigate to https://groups.google.com/d/forum/inl-heron-users.
+# Workshop Materials
 
-# Examples
+See workshop documentation at [HERON/doc/workshop](https://github.com/idaholab/HERON/tree/devel/doc/workshop).
+See workshop tests at [HERON/tests/workshop](https://github.com/idaholab/HERON/tree/devel/tests/workshop).
+
+# Other Examples
 
 Examples of integration tests for HERON can be found at [HERON/tests/integration_tests](https://github.com/idaholab/HERON/tree/devel/tests/integration_tests).
 
