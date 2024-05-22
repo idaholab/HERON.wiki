@@ -55,3 +55,6 @@ See workshop tests at [HERON/tests/workshop](https://github.com/idaholab/HERON/t
 
 Examples of integration tests for HERON can be found at [HERON/tests/integration_tests](https://github.com/idaholab/HERON/tree/devel/tests/integration_tests).
 
+# Citing HERON
+HERON is included in the U.S. Department of Energy [CODE database](https://www.osti.gov/doecode/biblio/45038), which includes citation guidelines for several citation styles.
+DOI:10.11578/dc.20200929.2
