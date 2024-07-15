@@ -54,3 +54,7 @@ There have been some issues with installing the IPOPT solver on Windows, particu
             <img src="https://github.com/idaholab/HERON/assets/109242402/2936400f-d1c6-4146-854d-199c87529386" width="75%" height="75%">
 
 If (1) and (2) generate a executable but when running HERON/RAVEN it errors saying the IPOPT executable can't be found, be sure to follow steps 3(a) - 3(c). 
+
+# Finding Data
+
+Note that input files can have a few different ways to find data.  Input files can specify that they are relative to `%HERON_DATA%`.  In a git clone this is stored in `HERON/data` but can be overridden with a `HERON_DATA` environmental variable.
