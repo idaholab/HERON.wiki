@@ -51,6 +51,10 @@ We previously had an emailing list that has since been discontinued.
 See workshop documentation at [HERON/doc/workshop](https://github.com/idaholab/HERON/tree/devel/doc/workshop).
 See workshop tests at [HERON/tests/workshop](https://github.com/idaholab/HERON/tree/devel/tests/workshop).
 
+# For Developers
+
+To run and access code coverage, see documentation for [code coverage](https://github.com/idaholab/HERON/wiki/Accessing-Code-Coverage).
+
 # Other Examples
 
 Examples of integration tests for HERON can be found at [HERON/tests/integration_tests](https://github.com/idaholab/HERON/tree/devel/tests/integration_tests).
