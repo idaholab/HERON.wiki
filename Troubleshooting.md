@@ -57,4 +57,4 @@ If (1) and (2) generate a executable but when running HERON/RAVEN it errors sayi
 
 # Finding Data
 
-Note that input files can have a few different ways to find data.  Input files can specify that they are relative to `%HERON_DATA%`.  In a git clone this is stored in `HERON/data` but can be overridden with a `HERON_DATA` environmental variable.
+Note that input files can have a few different ways to find data.  Input files can specify that they are relative to `%HERON_DATA%`.  In a git clone this is stored in `HERON/data` but can be overridden with a `HERON_DATA` environmental variable.  For pip installed HERON, a zip with the HERON data can be found on the releases page https://github.com/idaholab/HERON/releases
